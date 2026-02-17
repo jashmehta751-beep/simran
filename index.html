@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry Simran ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    background: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 25px;
+    width: 95%;
+    max-width: 750px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+    animation: fadeIn 1.5s ease-in-out;
+    position: relative;
+}
+
+h1 {
+    color: #e91e63;
+    font-size: 32px;
+}
+
+p {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.7;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.gallery img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background-color: #e91e63;
+    color: white;
+}
+
+#yesBtn:hover {
+    background-color: #c2185b;
+    transform: scale(1.05);
+}
+
+#noBtn {
+    background-color: #555;
+    color: white;
+    position: absolute;
+}
+
+#response {
+    display: none;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #e91e63;
+    font-size: 18px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <source src="aboutyou.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <h1>I'm Sorry, Simran ❤️</h1>
+
+    <p>
+        I’m truly sorry for being immature and stupid.
+        I’m sorry for not respecting time and for disrespecting you.
+    </p>
+
+    <p>
+        You deserve maturity.  
+        You deserve consistency.  
+        You deserve respect.
+    </p>
+
+    <p>
+        From <b>18th February onwards</b>, you will never have to take this disrespect again.
+        I promise to grow, to change, and to become the man you deserve.
+    </p>
+
+    <div class="gallery">
+        <img src="photo1.jpg">
+        <img src="photo2.jpg">
+        <img src="photo3.jpg">
+    </div>
+
+    <button id="yesBtn" onclick="forgive()">Yes, I forgive you ❤️</button>
+    <button id="noBtn">No 😒</button>
+
+    <div id="response">
+        Thank you for giving me another chance.
+        I won’t waste it. I love you. ❤️ — Jash
+    </div>
+</div>
+
+<script>
+function forgive() {
+    document.getElementById("response").style.display = "block";
+}
+
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function() {
+    const container = document.querySelector(".container");
+    const containerRect = container.getBoundingClientRect();
+    
+    const x = Math.random() * (containerRect.width - 100);
+    const y = Math.random() * (containerRect.height - 50);
+
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
